@@ -1388,3 +1388,12 @@ Together, let's transform community management from **coordination** to **govern
 
 </div>
 
+
+
+---
+
+## Claims maturity and evidence
+
+This repository follows the [Neelkanth Claims Maturity and Evidence Standard](https://github.com/dipankar1055-sketch/neelkanth-quantum-governance/blob/main/docs/claims-maturity-and-evidence-standard.md). Every material capability, integration, test, pilot, production, regulatory or outcome claim must be classified at the highest level supported by its own evidence: proposed architecture; documented design specification; implemented prototype; tested capability with published test evidence; authorised pilot; or production deployment with independently supportable evidence.
+
+A repository, version label, simulation, architecture diagram, code presence or self-attestation does not confer a higher maturity level. Unsupported claims must be qualified or marked UNVERIFIED / HOLD. The standard is a documentation control; linking to it does not itself validate this repository's claims.
